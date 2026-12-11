@@ -1,0 +1,24 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+env/
+venv/
+ENV/
+
+# Streamlit / IDEs
+.streamlit/
+.idea/
+.vscode/
+.DS_Store
+
+# Local data or test files
+*.docx
+*.pdf
+models/

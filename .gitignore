@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+pip-log.txt
+.pytest_cache/
+.coverage
+.mypy_cache/
+
+# Environment variables (contains sensitive data like HF_TOKEN)
+.env
+.env.*
+!.env.example
+
+# Model files (large binary files)
+/models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.gguf
+
+# Hugging Face cache
+.cache/
+.huggingface/
+~/.cache/huggingface/
+
+# Uploaded files and results
+*.docx
+*.doc
+
+# Logs and temporary files
+tmp/
+temp/
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker
+docker-compose.override.yml
