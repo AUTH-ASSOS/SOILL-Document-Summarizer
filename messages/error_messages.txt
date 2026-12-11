@@ -1,0 +1,12 @@
+# User-facing error messages
+# Format: ERROR_CATEGORY=Message shown to the user
+
+GPU_OOM=The request could not be completed because the GPU ran out of memory. Please try again with fewer or smaller documents.
+
+GPU_ERROR=A GPU processing error occurred while generating the summary. Please try again.
+
+DOCUMENT_ERROR=One or more uploaded documents could not be processed. Please check that the files are valid Word (.docx) documents.
+
+SYSTEM_MEMORY_ERROR=The server ran out of available memory while processing the request. Please try again later.
+
+INTERNAL_ERROR=An unexpected server error occurred while processing the request. Please try again later.
